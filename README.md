@@ -84,6 +84,14 @@ The script will generate data, train the model, print example recommendations, a
 
 ## Results
 
-Below is an example of model outputs showing item recommendations and latent-space similarities.
+Below are some examples of model outputs showing purchased items and recommendations.
 
-![Example Results](screenshot.png)
+### Example 1
+![Example Results](recommendations_0.png)
+
+
+### Example 2
+![Example Results](recommendations_2.png)
+
+### Example 3
+![Example Results](recommendations_120.png)

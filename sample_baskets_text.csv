@@ -1,0 +1,201 @@
+items
+"Router, Slicer_Software"
+"Laptop, RAM_16GB, Keyboard, UPS"
+"CPU, SSD_1TB, Monitor_27in, Power_Supply, UPS"
+"CPU, Motherboard, RAM_16GB, SSD_512GB, Monitor_24in"
+"Laptop, RAM_32GB"
+"Mouse, Power_Supply"
+"RAM_16GB, RAM_32GB, Monitor_24in, Mouse"
+"Gaming_GPU, Motherboard, RAM_32GB, Monitor_27in, Power_Supply, Printer_Enclosure, HDMI_Cable"
+"CPU, Motherboard, RAM_16GB, Monitor_24in, Monitor_27in, Mouse"
+"RAM_16GB, Keyboard, Printer_Enclosure, CAD_Software, Glue_Adhesive"
+"Monitor_24in, 3D_Printer, 3D_Filament_PLA, Printer_Enclosure, Tool_Kit, Glue_Adhesive"
+"Switch, 3D_Filament_PLA, Printer_Enclosure, Slicer_Software, Tool_Kit"
+"SSD_512GB, Monitor_24in, Keyboard, Mouse"
+"SSD_512GB, Keyboard, Mouse"
+"3D_Filament_PLA, Slicer_Software"
+"Laptop, Gaming_GPU, CPU, Motherboard, RAM_32GB, SSD_1TB"
+"Router, Ethernet_Cable"
+"CPU, Motherboard, Keyboard, Mouse, Webcam"
+"3D_Printer, 3D_Filament_PLA, Slicer_Software"
+"RAM_32GB, 3D_Printer, 3D_Filament_PLA, Printer_Enclosure, Slicer_Software, HDMI_Cable"
+"Laptop, RAM_16GB"
+Chair
+"Laptop, Motherboard, Mouse, Resin"
+Ethernet_Cable
+"SSD_512GB, Keyboard, Mouse, Resin"
+"CPU, SSD_512GB, Mouse"
+"Mouse, 3D_Printer, 3D_Filament_PLA, Glue_Adhesive"
+"Router, Switch"
+"Laptop, Motherboard, Monitor_24in, Keyboard"
+"Gaming_GPU, Motherboard, SSD_1TB, Power_Supply"
+"3D_Filament_PLA, Slicer_Software, Tool_Kit"
+"CPU, Mouse, Tool_Kit"
+"Laptop, CPU, SSD_512GB, Mouse"
+"Motherboard, SSD_512GB, Monitor_24in"
+"Desktop, CPU, SSD_512GB, SSD_1TB, Monitor_24in, Mouse, Resin"
+"RAM_32GB, 3D_Printer, 3D_Filament_PLA, Slicer_Software, Tool_Kit"
+"Desktop, Gaming_GPU, CPU, Motherboard, RAM_32GB, Monitor_27in, Mouse, Ethernet_Cable"
+"Gaming_GPU, Monitor_27in, Power_Supply, Tool_Kit"
+"Laptop, Ethernet_Cable, Slicer_Software, HDMI_Cable"
+"3D_Printer, 3D_Filament_PLA, Slicer_Software"
+"Desk, Chair, AI_Book"
+"Motherboard, Switch, Tool_Kit"
+Glue_Adhesive
+"RAM_16GB, SSD_1TB, Keyboard, Mouse"
+"3D_Printer, 3D_Filament_PLA, Glue_Adhesive"
+Ethernet_Cable
+"CPU, Monitor_27in, UPS"
+"Monitor_24in, Mouse, 3D_Filament_ABS"
+"Desktop, CPU, Motherboard, RAM_16GB, Monitor_24in, Keyboard, Mouse, 3D_Filament_ABS"
+"Ethernet_Cable, 3D_Printer, Desk, Chair"
+"Laptop, Desktop, Motherboard, RAM_32GB, SSD_1TB, Power_Supply"
+"SSD_512GB, Monitor_24in, Keyboard"
+"CPU, Motherboard, Monitor_27in, Power_Supply"
+"Router, Chair"
+"RAM_16GB, 3D_Printer, 3D_Filament_PLA, Tool_Kit"
+"Router, Ethernet_Cable, Chair"
+"Motherboard, SSD_512GB, Monitor_24in, Keyboard"
+"Laptop, CPU, Keyboard, Mouse"
+"SSD_1TB, Monitor_27in, Tool_Kit"
+Ethernet_Cable
+"SSD_512GB, Keyboard, Mouse"
+"3D_Printer, Glue_Adhesive"
+"Mouse, 3D_Filament_PLA, Slicer_Software, Tool_Kit, Glue_Adhesive"
+"Mouse, 3D_Printer, Tool_Kit"
+"CPU, Motherboard, Monitor_24in, Keyboard, Mouse, Webcam"
+"CPU, Monitor_24in, Desk"
+"CPU, RAM_32GB, SSD_512GB"
+"Router, Ethernet_Cable"
+"3D_Printer, Slicer_Software, Glue_Adhesive"
+"Switch, Ethernet_Cable"
+"Motherboard, SSD_1TB, Monitor_24in, Keyboard, Mouse"
+"Headset, Switch"
+"UPS, 3D_Filament_PLA, Printer_Enclosure, Slicer_Software, Glue_Adhesive"
+"Laptop, 3D_Filament_PLA, Printer_Enclosure, Slicer_Software"
+"Gaming_GPU, CPU, SSD_512GB, Monitor_24in, Mouse"
+Monitor_27in
+"Gaming_GPU, CPU, Motherboard, Monitor_27in, Power_Supply"
+Router
+"Monitor_24in, Router, Switch, Ethernet_Cable"
+RAM_16GB
+"RAM_16GB, Monitor_24in, Desk"
+"Gaming_GPU, Motherboard, RAM_32GB, SSD_1TB"
+"CPU, RAM_32GB, SSD_1TB, Monitor_27in, Power_Supply"
+"Laptop, RAM_32GB, Printer_Enclosure"
+"Desktop, CPU, Motherboard, Webcam"
+"SSD_1TB, 3D_Printer, Tool_Kit"
+"Mouse, Router"
+Router
+3D_Filament_PLA
+"Motherboard, 3D_Printer, 3D_Filament_PLA, Tool_Kit, Glue_Adhesive"
+Switch
+"Gaming_GPU, Motherboard, RAM_32GB"
+"Laptop, Slicer_Software"
+"Desktop, Gaming_GPU"
+"Mouse, Ethernet_Cable"
+"Gaming_GPU, CPU, RAM_32GB, SSD_1TB, Power_Supply"
+Desk
+"Router, Ethernet_Cable"
+"3D_Printer, Slicer_Software"
+"Laptop, Ethernet_Cable, Desk"
+"Gaming_GPU, CPU, Motherboard, RAM_32GB, Power_Supply, HDMI_Cable, Chair"
+"Laptop, Desk"
+"3D_Printer, Slicer_Software, Glue_Adhesive, Desk"
+"Router, Desk"
+Switch
+"Desktop, Gaming_GPU, CPU, Monitor_27in, Power_Supply, Tool_Kit"
+"CPU, Motherboard, Monitor_27in"
+"3D_Printer, 3D_Filament_PLA, Desk"
+"Motherboard, RAM_16GB, SSD_512GB, Keyboard, Mouse"
+"Desktop, CPU, Monitor_27in, Power_Supply"
+"CPU, SSD_512GB, Mouse"
+"Desktop, SSD_1TB, Monitor_27in, Power_Supply"
+"Keyboard, 3D_Filament_PLA, Printer_Enclosure"
+"CPU, RAM_16GB, SSD_512GB, Mouse"
+3D_Filament_PLA
+Ethernet_Cable
+Monitor_24in
+Router
+"Laptop, Ethernet_Cable, Chair"
+"Desktop, Gaming_GPU, CPU, Motherboard, RAM_32GB, Monitor_27in"
+"Desktop, Gaming_GPU, CPU, Motherboard, RAM_32GB, SSD_1TB, Power_Supply"
+"Desktop, Gaming_GPU, CPU, RAM_32GB"
+"Router, Slicer_Software"
+3D_Printer
+"Router, Desk"
+Laptop
+Router
+"Gaming_GPU, RAM_32GB, SSD_1TB, Monitor_27in, Power_Supply"
+"Headset, Switch, UPS"
+Keyboard
+"3D_Printer, 3D_Filament_PLA, Slicer_Software, Tool_Kit"
+"SSD_512GB, Keyboard, Mouse, UPS"
+"3D_Printer, Printer_Enclosure, Slicer_Software, Glue_Adhesive"
+Switch
+"Gaming_GPU, CPU, SSD_1TB, Monitor_27in, Power_Supply"
+Laptop
+"Desktop, Gaming_GPU, CPU, Motherboard, RAM_32GB, SSD_1TB, Power_Supply"
+Slicer_Software
+"Motherboard, RAM_16GB, SSD_512GB, Glue_Adhesive"
+"CPU, Motherboard, RAM_32GB, SSD_1TB, Headset, Power_Supply"
+"Desktop, RAM_16GB, Monitor_24in, Keyboard"
+"Desktop, CPU, Motherboard, Power_Supply, Resin, Tool_Kit"
+"Monitor_27in, 3D_Filament_PLA, Printer_Enclosure, Tool_Kit"
+Desk
+"Webcam, Router, Ethernet_Cable"
+"Motherboard, SSD_512GB, Keyboard, Chair"
+"Laptop, CPU"
+"CPU, Power_Supply"
+"SSD_1TB, 3D_Printer, 3D_Filament_PLA, Slicer_Software, Tool_Kit"
+"Laptop, SSD_512GB, Monitor_24in"
+Ethernet_Cable
+"Ethernet_Cable, UPS"
+"3D_Printer, 3D_Filament_PLA, 3D_Filament_ABS, Tool_Kit"
+Ethernet_Cable
+"RAM_16GB, Monitor_24in, Mouse, CAD_Software"
+"3D_Printer, 3D_Filament_PLA, Tool_Kit"
+SSD_1TB
+3D_Printer
+Router
+Ethernet_Cable
+"Laptop, Motherboard, RAM_16GB, SSD_512GB, Keyboard, Mouse"
+3D_Filament_ABS
+"Router, Switch, Ethernet_Cable"
+"Desktop, Motherboard, 3D_Filament_PLA, Chair"
+"CPU, RAM_16GB, Monitor_24in, Keyboard"
+"Gaming_GPU, Motherboard, RAM_32GB, SSD_1TB, Monitor_27in, Power_Supply"
+"Laptop, SSD_512GB, SSD_1TB, Keyboard, Mouse"
+"Motherboard, RAM_16GB, Keyboard, Mouse"
+CPU
+"Desktop, CPU"
+Laptop
+"CPU, SSD_512GB, Monitor_24in, Keyboard, Mouse"
+"3D_Filament_PLA, Slicer_Software"
+"Desktop, Monitor_27in, 3D_Printer, 3D_Filament_PLA, Printer_Enclosure, Glue_Adhesive"
+"3D_Printer, 3D_Filament_PLA, Tool_Kit"
+"Gaming_GPU, CPU, Motherboard, SSD_1TB, Power_Supply"
+"Laptop, Monitor_24in, Resin"
+Ethernet_Cable
+"Gaming_GPU, RAM_32GB, SSD_1TB, Monitor_27in, Power_Supply, UPS"
+"Desktop, Router, Switch, UPS"
+Mouse
+Switch
+"3D_Printer, 3D_Filament_PLA, Printer_Enclosure"
+"Laptop, Desktop, RAM_16GB, Keyboard, Mouse, Slicer_Software"
+"Laptop, CPU, Motherboard, RAM_16GB, SSD_512GB, Mouse, Glue_Adhesive"
+"SSD_512GB, SSD_1TB, Monitor_24in, Webcam, Tool_Kit"
+"Desktop, Motherboard, SSD_512GB, Headset, Chair"
+"CPU, SSD_512GB"
+"Laptop, Monitor_24in, Keyboard"
+"Gaming_GPU, 3D_Printer, 3D_Filament_PLA, Tool_Kit, Glue_Adhesive"
+"Gaming_GPU, CPU, Motherboard, SSD_1TB, Monitor_27in"
+"Gaming_GPU, Ethernet_Cable, 3D_Printer"
+"Switch, Ethernet_Cable, 3D_Printer"
+"SSD_512GB, Monitor_24in"
+"Desktop, RAM_32GB, Monitor_27in, Power_Supply"
+CPU
+"Laptop, Motherboard, RAM_16GB, Mouse, Slicer_Software"
+"Desktop, CPU, SSD_1TB, Monitor_27in, Power_Supply"
+Motherboard
+"CPU, Motherboard, Keyboard, Mouse, Glue_Adhesive"
