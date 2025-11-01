@@ -9,6 +9,9 @@ from tensorflow import keras
 from tensorflow.keras import layers, optimizers, losses, callbacks
 from utils import plot_basket_and_recommendations
 
+output_dir = "output"
+os.makedirs(output_dir, exist_ok=True)
+
 # Dataset
 df = pd.read_csv('dataset.csv')
 catalog = list(df.columns)
@@ -135,7 +138,7 @@ for item in ["3D_Printer", "Gaming_GPU", "Laptop", "Router"]:
         print("  (item not in catalog)")
 
 # Save artifacts
-out_dir = os.path.abspath(".")
+out_dir = os.path.abspath("output")
 os.makedirs(out_dir, exist_ok=True)
 df.head(200).to_csv(os.path.join(out_dir, "sample_transactions.csv"), index=False)
 # Save first 200 human-readable baskets for inspection
@@ -150,6 +153,8 @@ for idx in sample_indices:
     purchased = [catalog[i] for i in np.where(basket == 1)[0]]
     recs = recommend_by_reconstruction(basket, top_n=6)
     recommended_items = [r[0] for r in recs]
-    plot_basket_and_recommendations(purchased, recommended_items, filename=f"recommendations_{idx}.png")
+    filename = os.path.join(output_dir, f"recommendations_{idx}.png")
+    plot_basket_and_recommendations(purchased, recommended_items, filename=filename)
+
 np.save(os.path.join(out_dir, "item_latents.npy"), item_latents)
 autoencoder.save(os.path.join(out_dir, "shopping_autoencoder_model.keras"))
